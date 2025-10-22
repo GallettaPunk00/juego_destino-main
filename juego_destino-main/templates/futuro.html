@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tu Futuro</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="futuro-container">
+        <h1>Hola {{ session['nombre'] }}!</h1>
+        <p>Tu color favorito es {{ session['color'] }}, amas a los {{ session['animal'] }} y sueñas con vivir en {{ session['ciudad'] }}.</p>
+        <h2>🔮 Predicción del destino:</h2>
+        <div class="prediccion">{{ prediccion }}</div>
+        <a href="/">Volver al formulario</a>
+    </div>
+</body>
+</html>
